@@ -11,6 +11,7 @@ const target = p.get('to');
 const s = document.getElementById('s');
 (async () => {
   if (!window.opener || !ALLOWED.includes(target)) { s.textContent = 'No allowed opener.'; return; }
+  window.opener.postMessage({ osping: 1, ids: ids.length }, target);
   for (const id of ids) {
     s.textContent = 'Fetching ' + id + '…';
     const b = await fetch('https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/' + id + '.mp4').then(r => r.blob());
