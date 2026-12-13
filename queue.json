@@ -1,182 +1,262 @@
 [
-  {
-    "id": "wall-street-01",
-    "file": "videos/wall-street-01.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-01.mp4",
-    "title": "How Wall Street Happened, Part 1 of 11",
-    "caption": "Wall Street is named after an actual wall, built in 1653 to keep people out. #wallstreet #history #newyork #nyc #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-02",
-    "file": "videos/wall-street-02.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-02.mp4",
-    "title": "How Wall Street Happened, Part 2 of 11",
-    "caption": "Twenty-four brokers, one short agreement, and a tree that may never have existed. #wallstreet #nyse #history #finance #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-03",
-    "file": "videos/wall-street-03.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-03.mp4",
-    "title": "How Wall Street Happened, Part 3 of 11",
-    "caption": "They printed 50,000 fake shares, fled to New Jersey, then tried to corner all the gold in America. #blackfriday #history #wallstreet #robberbarons #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-04",
-    "file": "videos/wall-street-04.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-04.mp4",
-    "title": "How Wall Street Happened, Part 4 of 11",
-    "caption": "The first women brokers, the first market crash, and the first Dow: 40.94. #wallstreet #history #dowjones #finance #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-05",
-    "file": "videos/wall-street-05.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-05.mp4",
-    "title": "How Wall Street Happened, Part 5 of 11",
-    "caption": "J. P. Morgan locked the doors until the bankers agreed. Then a bomb went off on Wall Street. #jpmorgan #history #wallstreet #1907 #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-06",
-    "file": "videos/wall-street-06.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-06.mp4",
-    "title": "How Wall Street Happened, Part 6 of 11",
-    "caption": "A secret spire, a $205 bid, and a 25-year fall. #1929 #stockmarketcrash #history #wallstreet #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-07",
-    "file": "videos/wall-street-07.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-07.mp4",
-    "title": "How Wall Street Happened, Part 7 of 11",
-    "caption": "The hero of Black Thursday ended up in Sing Sing. And someone threw dollar bills onto the trading floor. #wallstreet #history #nyse #finance #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-08",
-    "file": "videos/wall-street-08.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-08.mp4",
-    "title": "How Wall Street Happened, Part 8 of 11",
-    "caption": "The stock exchange used to close on Wednesdays to catch up on paperwork. #wallstreet #history #nasdaq #blackmonday #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-09",
-    "file": "videos/wall-street-09.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-09.mp4",
-    "title": "How Wall Street Happened, Part 9 of 11",
-    "caption": "Someone left a 3.5-ton bronze bull outside the exchange without asking. #chargingbull #wallstreet #history #nyc #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-10",
-    "file": "videos/wall-street-10.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-10.mp4",
-    "title": "How Wall Street Happened, Part 10 of 11",
-    "caption": "The New York Stock Exchange now trades in a data center in New Jersey. #wallstreet #history #nyse #flashcrash #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "wall-street-11",
-    "file": "videos/wall-street-11.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-11.mp4",
-    "title": "How Wall Street Happened, Part 11 of 11",
-    "caption": "The street named after a wall built to keep people out. Now people are moving in. #wallstreet #nyc #history #financialdistrict #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "zuckerberg-01",
-    "file": "videos/zuckerberg-01.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-01.mp4",
-    "title": "How Mark Zuckerberg Took Over the World, Part 1 of 7",
-    "caption": "He owns about 13% of Meta and controls about 61% of the votes. It started with a dentist's son, a music player he wouldn't sell, and a Harvard website called Facemash. #markzuckerberg #facebook #meta #history #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "zuckerberg-02",
-    "file": "videos/zuckerberg-02.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-02.mp4",
-    "title": "How Mark Zuckerberg Took Over the World, Part 2 of 7",
-    "caption": "\"I can do it better than they can, and I can do it in a week.\" Thefacebook, an $85-a-month server, the Winklevoss lawsuit, and a summer in Palo Alto that never ended. #facebook #markzuckerberg #winklevoss #startup #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "zuckerberg-03",
-    "file": "videos/zuckerberg-03.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-03.mp4",
-    "title": "How Mark Zuckerberg Took Over the World, Part 3 of 7",
-    "caption": "At 22 he turned down $1 billion from Yahoo. Then News Feed launched, 700,000 students protested, and the protest spread through News Feed itself. #facebook #yahoo #markzuckerberg #tech #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "zuckerberg-04",
-    "file": "videos/zuckerberg-04.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-04.mp4",
-    "title": "How Mark Zuckerberg Took Over the World, Part 4 of 7",
-    "caption": "Instagram had 13 employees. The IPO closed 23 cents above its price. \"It is better to buy than compete.\" Then WhatsApp, for $19 billion. #facebook #instagram #whatsapp #ipo #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "zuckerberg-05",
-    "file": "videos/zuckerberg-05.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-05.mp4",
-    "title": "How Mark Zuckerberg Took Over the World, Part 5 of 7",
-    "caption": "Up to 87 million profiles. Nearly five hours in front of the Senate. \"Senator, we run ads.\" Then a new name, a new world, and the first drop in users ever. #cambridgeanalytica #meta #markzuckerberg #metaverse #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "zuckerberg-06",
-    "file": "videos/zuckerberg-06.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-06.mp4",
-    "title": "How Mark Zuckerberg Took Over the World, Part 6 of 7",
-    "caption": "$230 billion gone in a day. More than $80 billion lost on the metaverse, then a turn to superintelligence. A judge quotes an ancient Greek philosopher, and a new stock comes with no votes at all. #meta #ai #markzuckerberg #superintelligence #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  },
-  {
-    "id": "zuckerberg-07",
-    "file": "videos/zuckerberg-07.mp4",
-    "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-07.mp4",
-    "title": "How Mark Zuckerberg Took Over the World, Part 7 of 7",
-    "caption": "He agreed to stay in California for eight years. Then $135 to $145 billion on AI in a single year, nearly 98% of revenue from ads, and investors who don't have the votes. #meta #markzuckerberg #ai #business #oddlyspecific",
-    "youtube": "pending",
-    "instagram": "pending",
-    "tiktok": "pending"
-  }
+ {
+  "id": "wall-street-01",
+  "file": "videos/wall-street-01.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-01.mp4",
+  "title": "How Wall Street Happened, Part 1 of 11",
+  "caption": "Wall Street is named after an actual wall, built in 1653 to keep people out. #wallstreet #history #newyork #nyc #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-02",
+  "file": "videos/wall-street-02.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-02.mp4",
+  "title": "How Wall Street Happened, Part 2 of 11",
+  "caption": "Twenty-four brokers, one short agreement, and a tree that may never have existed. #wallstreet #nyse #history #finance #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-03",
+  "file": "videos/wall-street-03.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-03.mp4",
+  "title": "How Wall Street Happened, Part 3 of 11",
+  "caption": "They printed 50,000 fake shares, fled to New Jersey, then tried to corner all the gold in America. #blackfriday #history #wallstreet #robberbarons #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-04",
+  "file": "videos/wall-street-04.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-04.mp4",
+  "title": "How Wall Street Happened, Part 4 of 11",
+  "caption": "The first women brokers, the first market crash, and the first Dow: 40.94. #wallstreet #history #dowjones #finance #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-05",
+  "file": "videos/wall-street-05.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-05.mp4",
+  "title": "How Wall Street Happened, Part 5 of 11",
+  "caption": "J. P. Morgan locked the doors until the bankers agreed. Then a bomb went off on Wall Street. #jpmorgan #history #wallstreet #1907 #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-06",
+  "file": "videos/wall-street-06.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-06.mp4",
+  "title": "How Wall Street Happened, Part 6 of 11",
+  "caption": "A secret spire, a $205 bid, and a 25-year fall. #1929 #stockmarketcrash #history #wallstreet #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-07",
+  "file": "videos/wall-street-07.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-07.mp4",
+  "title": "How Wall Street Happened, Part 7 of 11",
+  "caption": "The hero of Black Thursday ended up in Sing Sing. And someone threw dollar bills onto the trading floor. #wallstreet #history #nyse #finance #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-08",
+  "file": "videos/wall-street-08.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-08.mp4",
+  "title": "How Wall Street Happened, Part 8 of 11",
+  "caption": "The stock exchange used to close on Wednesdays to catch up on paperwork. #wallstreet #history #nasdaq #blackmonday #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-09",
+  "file": "videos/wall-street-09.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-09.mp4",
+  "title": "How Wall Street Happened, Part 9 of 11",
+  "caption": "Someone left a 3.5-ton bronze bull outside the exchange without asking. #chargingbull #wallstreet #history #nyc #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-10",
+  "file": "videos/wall-street-10.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-10.mp4",
+  "title": "How Wall Street Happened, Part 10 of 11",
+  "caption": "The New York Stock Exchange now trades in a data center in New Jersey. #wallstreet #history #nyse #flashcrash #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "wall-street-11",
+  "file": "videos/wall-street-11.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/wall-street-11.mp4",
+  "title": "How Wall Street Happened, Part 11 of 11",
+  "caption": "The street named after a wall built to keep people out. Now people are moving in. #wallstreet #nyc #history #financialdistrict #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "zuckerberg-01",
+  "file": "videos/zuckerberg-01.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-01.mp4",
+  "title": "How Mark Zuckerberg Took Over the World, Part 1 of 7",
+  "caption": "He owns about 13% of Meta and controls about 61% of the votes. It started with a dentist's son, a music player he wouldn't sell, and a Harvard website called Facemash. #markzuckerberg #facebook #meta #history #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "zuckerberg-02",
+  "file": "videos/zuckerberg-02.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-02.mp4",
+  "title": "How Mark Zuckerberg Took Over the World, Part 2 of 7",
+  "caption": "\"I can do it better than they can, and I can do it in a week.\" Thefacebook, an $85-a-month server, the Winklevoss lawsuit, and a summer in Palo Alto that never ended. #facebook #markzuckerberg #winklevoss #startup #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "zuckerberg-03",
+  "file": "videos/zuckerberg-03.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-03.mp4",
+  "title": "How Mark Zuckerberg Took Over the World, Part 3 of 7",
+  "caption": "At 22 he turned down $1 billion from Yahoo. Then News Feed launched, 700,000 students protested, and the protest spread through News Feed itself. #facebook #yahoo #markzuckerberg #tech #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "zuckerberg-04",
+  "file": "videos/zuckerberg-04.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-04.mp4",
+  "title": "How Mark Zuckerberg Took Over the World, Part 4 of 7",
+  "caption": "Instagram had 13 employees. The IPO closed 23 cents above its price. \"It is better to buy than compete.\" Then WhatsApp, for $19 billion. #facebook #instagram #whatsapp #ipo #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "zuckerberg-05",
+  "file": "videos/zuckerberg-05.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-05.mp4",
+  "title": "How Mark Zuckerberg Took Over the World, Part 5 of 7",
+  "caption": "Up to 87 million profiles. Nearly five hours in front of the Senate. \"Senator, we run ads.\" Then a new name, a new world, and the first drop in users ever. #cambridgeanalytica #meta #markzuckerberg #metaverse #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "zuckerberg-06",
+  "file": "videos/zuckerberg-06.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-06.mp4",
+  "title": "How Mark Zuckerberg Took Over the World, Part 6 of 7",
+  "caption": "$230 billion gone in a day. More than $80 billion lost on the metaverse, then a turn to superintelligence. A judge quotes an ancient Greek philosopher, and a new stock comes with no votes at all. #meta #ai #markzuckerberg #superintelligence #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "zuckerberg-07",
+  "file": "videos/zuckerberg-07.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/zuckerberg-07.mp4",
+  "title": "How Mark Zuckerberg Took Over the World, Part 7 of 7",
+  "caption": "He agreed to stay in California for eight years. Then $135 to $145 billion on AI in a single year, nearly 98% of revenue from ads, and investors who don't have the votes. #meta #markzuckerberg #ai #business #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-01",
+  "file": "videos/australia-01.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-01.mp4",
+  "title": "How Australia Happened, Part 1 of 8",
+  "caption": "Britain founded a colony on a beach nobody in its government had ever seen. But people had been living there for tens of thousands of years, and the first Europeans to arrive were not impressed. #australia #history #oddlyspecific #aboriginalhistory #explorers",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-02",
+  "file": "videos/australia-02.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-02.mp4",
+  "title": "How Australia Happened, Part 2 of 8",
+  "caption": "Shipwreck survivors, a mutiny and more than a hundred murders. A carpenter who swam ashore with a flag. Black swans that weren't supposed to exist. Then Captain Cook. #australia #history #batavia #captaincook #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-03",
+  "file": "videos/australia-03.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-03.mp4",
+  "title": "How Australia Happened, Part 3 of 8",
+  "caption": "America stopped taking Britain's convicts, so Britain sent 11 ships to the other side of the planet. The youngest known convict said he was nine. #australia #firstfleet #history #convicts #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-04",
+  "file": "videos/australia-04.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-04.mp4",
+  "title": "How Australia Happened, Part 4 of 8",
+  "caption": "Two years without news from home. A ship carrying 200 more convicts and no food to spare. And William Bligh, of the Bounty, facing his third mutiny. #australia #williambligh #history #mutiny #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-05",
+  "file": "videos/australia-05.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-05.mp4",
+  "title": "How Australia Happened, Part 5 of 8",
+  "caption": "A convicted forger on the $10 note. Myall Creek, the one time the law reached the frontier. Then gold, and people from everywhere. #australia #goldrush #history #colonialhistory #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-06",
+  "file": "videos/australia-06.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-06.mp4",
+  "title": "How Australia Happened, Part 6 of 8",
+  "caption": "A stockade at Ballarat that fell in minutes. A couple of dozen rabbits. And a capital that had to be at least 100 miles from Sydney. #australia #eureka #canberra #federation #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-07",
+  "file": "videos/australia-07.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-07.mp4",
+  "title": "How Australia Happened, Part 7 of 8",
+  "caption": "A dictation test in any language the officer chose. Gallipoli, the Ten Pound Poms, and two million new arrivals. #australia #gallipoli #anzac #history #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "australia-08",
+  "file": "videos/australia-08.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/australia-08.mp4",
+  "title": "How Australia Happened, Part 8 of 8",
+  "caption": "A referendum where more than 90% voted yes, the court that overturned \"land belonging to no one,\" and the country of birth that overtook England by about 70 people. #australia #mabo #history #immigration #oddlyspecific",
+  "youtube": "pending",
+  "instagram": "pending",
+  "tiktok": "pending"
+ }
 ]
