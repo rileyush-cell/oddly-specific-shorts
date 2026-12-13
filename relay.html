@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Oddly Specific relay</title></head>
+<body style="font:14px sans-serif;padding:12px">
+<div id="s">Loading…</div>
+<script>
+// Hands this repo's own videos to the scheduling page that opened this window.
+const ALLOWED = ['https://business.facebook.com', 'https://www.tiktok.com'];
+const p = new URLSearchParams(location.search);
+const ids = (p.get('ids') || '').split(',').filter(x => /^[a-z0-9-]+$/.test(x));
+const target = p.get('to');
+const s = document.getElementById('s');
+(async () => {
+  if (!window.opener || !ALLOWED.includes(target)) { s.textContent = 'No allowed opener.'; return; }
+  for (const id of ids) {
+    s.textContent = 'Fetching ' + id + '…';
+    const b = await fetch('https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/' + id + '.mp4').then(r => r.blob());
+    window.opener.postMessage({ osblob: 1, name: id, blob: b }, target);
+  }
+  s.textContent = 'Sent ' + ids.length + ' video(s). You can close this window.';
+})();
+</script>
+</body></html>
