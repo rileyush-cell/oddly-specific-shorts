@@ -258,5 +258,77 @@
   "youtube": "done (scheduled in Studio)",
   "instagram": "done (scheduled in Business Suite)",
   "tiktok": "done (scheduled in TikTok Studio)"
+ },
+ {
+  "id": "dotcom-01",
+  "file": "videos/dotcom-01.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/dotcom-01.mp4",
+  "title": "The Bubble That Built the Internet, Part 1 of 6",
+  "caption": "The most famous dog in America was a sock, and his company lasted less than nine months on the stock market. Then a browser company with no profits opened at $71. #dotcom #history #netscape #petscom #oddlyspecific",
+  "scheduled_et": "2026-12-15 12:00",
+  "youtube": "pending",
+  "instagram": "pending",
+  "facebook": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "dotcom-02",
+  "file": "videos/dotcom-02.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/dotcom-02.mp4",
+  "title": "The Bubble That Built the Internet, Part 2 of 6",
+  "caption": "Greenspan asked one question and markets fell around the world. Then a company that lost $5.8 million on $1.2 million in revenue went up 606% on its first day. #dotcom #history #stockmarket #ipo #oddlyspecific",
+  "scheduled_et": "2026-12-15 14:00",
+  "youtube": "pending",
+  "instagram": "pending",
+  "facebook": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "dotcom-03",
+  "file": "videos/dotcom-03.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/dotcom-03.mp4",
+  "title": "The Bubble That Built the Internet, Part 3 of 6",
+  "caption": "Free one-hour delivery of a single candy bar. A $1 billion warehouse order. AOL buys Time Warner, and the Dot-Com Super Bowl. #dotcom #history #superbowl #webvan #oddlyspecific",
+  "scheduled_et": "2026-12-15 16:00",
+  "youtube": "pending",
+  "instagram": "pending",
+  "facebook": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "dotcom-04",
+  "file": "videos/dotcom-04.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/dotcom-04.mp4",
+  "title": "The Bubble That Built the Internet, Part 4 of 6",
+  "caption": "The Nasdaq peaks, Barron's asks how long the cash will last, and the market loses a quarter of its value in one week. One company left behind about 40,000 Frisbees. #dotcom #history #nasdaq #stockmarketcrash #oddlyspecific",
+  "scheduled_et": "2026-12-15 18:00",
+  "youtube": "pending",
+  "instagram": "pending",
+  "facebook": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "dotcom-05",
+  "file": "videos/dotcom-05.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/dotcom-05.mp4",
+  "title": "The Bubble That Built the Internet, Part 5 of 6",
+  "caption": "Pets.com shuts down. Amazon's shareholder letter starts with \"Ouch.\" Then the companies that built the internet's plumbing go bankrupt. #dotcom #history #amazon #crash #oddlyspecific",
+  "scheduled_et": "2026-12-15 20:00",
+  "youtube": "pending",
+  "instagram": "pending",
+  "facebook": "pending",
+  "tiktok": "pending"
+ },
+ {
+  "id": "dotcom-06",
+  "file": "videos/dotcom-06.mp4",
+  "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/dotcom-06.mp4",
+  "title": "The Bubble That Built the Internet, Part 6 of 6",
+  "caption": "In 2002, 97% of America's fiber capacity went unused at any given moment. That's what made YouTube possible. And the sock puppet found a new job. #dotcom #history #youtube #internet #oddlyspecific",
+  "scheduled_et": "2026-12-15 22:00",
+  "youtube": "pending",
+  "instagram": "pending",
+  "facebook": "pending",
+  "tiktok": "pending"
  }
 ]
