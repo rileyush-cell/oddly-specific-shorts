@@ -692,9 +692,9 @@
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/jobs-01.mp4",
     "scheduled_et": "2026-12-23 08:00",
     "youtube": "scheduled",
-    "instagram": "pending",
-    "facebook": "pending",
-    "tiktok": "pending"
+    "instagram": "scheduled",
+    "facebook": "scheduled",
+    "tiktok": "scheduled"
   },
   {
     "id": "jobs-02",
@@ -704,9 +704,9 @@
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/jobs-02.mp4",
     "scheduled_et": "2026-12-23 10:00",
     "youtube": "scheduled",
-    "instagram": "pending",
-    "facebook": "pending",
-    "tiktok": "pending"
+    "instagram": "scheduled",
+    "facebook": "scheduled",
+    "tiktok": "scheduled"
   },
   {
     "id": "jobs-03",
@@ -716,9 +716,9 @@
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/jobs-03.mp4",
     "scheduled_et": "2026-12-23 12:00",
     "youtube": "scheduled",
-    "instagram": "pending",
-    "facebook": "pending",
-    "tiktok": "pending"
+    "instagram": "scheduled",
+    "facebook": "scheduled",
+    "tiktok": "scheduled"
   },
   {
     "id": "jobs-04",
@@ -728,9 +728,9 @@
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/jobs-04.mp4",
     "scheduled_et": "2026-12-23 14:00",
     "youtube": "scheduled",
-    "instagram": "pending",
-    "facebook": "pending",
-    "tiktok": "pending"
+    "instagram": "scheduled",
+    "facebook": "scheduled",
+    "tiktok": "scheduled"
   },
   {
     "id": "jobs-05",
@@ -740,9 +740,9 @@
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/jobs-05.mp4",
     "scheduled_et": "2026-12-23 16:00",
     "youtube": "scheduled",
-    "instagram": "pending",
-    "facebook": "pending",
-    "tiktok": "pending"
+    "instagram": "scheduled",
+    "facebook": "scheduled",
+    "tiktok": "scheduled"
   },
   {
     "id": "jobs-06",
@@ -752,9 +752,9 @@
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/jobs-06.mp4",
     "scheduled_et": "2026-12-23 18:00",
     "youtube": "scheduled",
-    "instagram": "pending",
-    "facebook": "pending",
-    "tiktok": "pending"
+    "instagram": "scheduled",
+    "facebook": "scheduled",
+    "tiktok": "scheduled"
   },
   {
     "id": "jobs-07",
@@ -764,8 +764,8 @@
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/jobs-07.mp4",
     "scheduled_et": "2026-12-23 20:00",
     "youtube": "scheduled",
-    "instagram": "pending",
-    "facebook": "pending",
-    "tiktok": "pending"
+    "instagram": "scheduled",
+    "facebook": "scheduled",
+    "tiktok": "scheduled"
   }
 ]
