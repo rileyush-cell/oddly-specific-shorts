@@ -920,10 +920,12 @@
     "file": "videos/trenton-01.mp4",
     "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/trenton-01.mp4",
     "scheduled_et": "2026-12-25 08:00",
-    "youtube": "pending",
+    "youtube": "scheduled",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "youtube_scheduled_et": "2026-12-25 08:00",
+    "youtube_video_id": "kCgjwoFj8RE"
   },
   {
     "id": "trenton-02",
@@ -935,7 +937,8 @@
     "youtube": "pending",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "note": "Windsor YouTube upload limit is 1/day; schedule YouTube, IG/FB and TikTok in Chrome"
   },
   {
     "id": "trenton-03",
@@ -947,7 +950,8 @@
     "youtube": "pending",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "note": "Windsor YouTube upload limit is 1/day; schedule YouTube, IG/FB and TikTok in Chrome"
   },
   {
     "id": "trenton-04",
@@ -959,7 +963,8 @@
     "youtube": "pending",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "note": "Windsor YouTube upload limit is 1/day; schedule YouTube, IG/FB and TikTok in Chrome"
   },
   {
     "id": "trenton-05",
@@ -971,7 +976,8 @@
     "youtube": "pending",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "note": "Windsor YouTube upload limit is 1/day; schedule YouTube, IG/FB and TikTok in Chrome"
   },
   {
     "id": "trenton-06",
@@ -983,7 +989,8 @@
     "youtube": "pending",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "note": "Windsor YouTube upload limit is 1/day; schedule YouTube, IG/FB and TikTok in Chrome"
   },
   {
     "id": "trenton-07",
@@ -995,7 +1002,8 @@
     "youtube": "pending",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "note": "Windsor YouTube upload limit is 1/day; schedule YouTube, IG/FB and TikTok in Chrome"
   },
   {
     "id": "trenton-08",
@@ -1007,6 +1015,7 @@
     "youtube": "pending",
     "instagram": "pending",
     "facebook": "pending",
-    "tiktok": "pending"
+    "tiktok": "pending",
+    "note": "Windsor YouTube upload limit is 1/day; schedule YouTube, IG/FB and TikTok in Chrome"
   }
 ]
