@@ -796,10 +796,11 @@
   "file": "videos/christmas-01.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-01.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  },
  {
   "id": "christmas-02",
@@ -808,10 +809,11 @@
   "file": "videos/christmas-02.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-02.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  },
  {
   "id": "christmas-03",
@@ -820,10 +822,11 @@
   "file": "videos/christmas-03.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-03.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  },
  {
   "id": "christmas-04",
@@ -832,10 +835,11 @@
   "file": "videos/christmas-04.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-04.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  },
  {
   "id": "christmas-05",
@@ -844,10 +848,11 @@
   "file": "videos/christmas-05.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-05.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  },
  {
   "id": "christmas-06",
@@ -856,10 +861,11 @@
   "file": "videos/christmas-06.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-06.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  },
  {
   "id": "christmas-07",
@@ -868,10 +874,11 @@
   "file": "videos/christmas-07.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-07.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  },
  {
   "id": "christmas-08",
@@ -880,9 +887,10 @@
   "file": "videos/christmas-08.mp4",
   "video_url": "https://raw.githubusercontent.com/rileyush-cell/oddly-specific-shorts/main/videos/christmas-08.mp4",
   "scheduled_et": "2026-12-24 08:00",
-  "youtube": "pending-schedule",
+  "youtube": "scheduled",
   "instagram": "pending-schedule",
   "facebook": "pending-schedule",
-  "tiktok": "pending-schedule"
+  "tiktok": "pending-schedule",
+  "youtube_scheduled_et": "2026-12-24 08:00"
  }
 ]
